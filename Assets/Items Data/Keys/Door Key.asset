@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bb800921208d8f4d80dbc63ffa64ee7, type: 3}
+  m_Name: Door Key
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Door Key
+  description: Used to open door
+  icon: {fileID: 4143605862378377139, guid: 76a0ae3b6739b9d49b8afe591137c19d, type: 3}
+  itemType: 5
+  stackable: 0
+  maxStack: 99
+  worldPrefab: {fileID: 0}
+  canEquip: 0
+  equipmentSlot: 0
+  equippedPrefab: {fileID: 0}
+  armorPrefab: {fileID: 0}
+  weight: 0
+  attack: 0
+  defense: 0
+  handPosition: {x: 0, y: 0, z: 0}
+  handRotation: {x: 0, y: 0, z: 0}
+  handScale: {x: 1, y: 1, z: 1}
+  requiredLevel: 1
+  requiredStrength: 0
+  requiredVigor: 0
+  requiredEndurance: 0
+  canDrop: 0

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bb800921208d8f4d80dbc63ffa64ee7, type: 3}
+  m_Name: HealthPotion
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Health Potion
+  description: Increases health
+  icon: {fileID: 21300000, guid: bcb0985a68a4fd14d9a8d5ea2b6f88aa, type: 3}
+  itemType: 3
+  stackable: 1
+  maxStack: 5
+  worldPrefab: {fileID: 2487369791871373013, guid: 464e3530b09ed194fbedc97d6781e823, type: 3}

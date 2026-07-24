@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bb800921208d8f4d80dbc63ffa64ee7, type: 3}
+  m_Name: Armor
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Iron Armor
+  description: BAsic armor
+  icon: {fileID: 0}
+  itemType: 2
+  stackable: 0
+  maxStack: 99
+  worldPrefab: {fileID: 2487369791871373013, guid: 00a7c154ec45aaf4cbe2a0d8200f3029, type: 3}
+  canEquip: 1
+  equipmentSlot: 4
+  equippedPrefab: {fileID: 0}
+  armorPrefab: {fileID: 919132149155446097, guid: bb05eca7782c6a94b8dfa74d8124877a, type: 3}
+  weight: 10
+  attack: 0
+  defense: 0
+  handPosition: {x: 0, y: 0, z: 0}
+  handRotation: {x: 0, y: 0, z: 0}
+  handScale: {x: 1, y: 1, z: 1}
+  requiredLevel: 1
+  requiredStrength: 0
+  requiredVigor: 0
+  requiredEndurance: 0
